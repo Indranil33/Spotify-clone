@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li class="brand"><img src="image/logo.webp" alt="spotify">Spotify</li>
+            <li>Home</li>
+            <li>About</li>
+            <li>Account</li>
+            <li class="searchBox">
+                <input type="text" placeholder="Search songs...">
+            </li>
+            <li class="setting">Settings</li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="songList">
+             <h1>Best of the best</h1>
+             <div>
+                <div class="songItem">
+                    <img src="image/Bure din.jpg" alt="1">
+                    <span>Bure din</span>
+                    <span class="songListPlay"><span class="Timestamp">05:34</span> <i class="fa-solid fa-play"></i></span>
+                </div>
+                <div class="songItem">
+                    <img src="image/kavish.jpg" alt="2">
+                    <span>Kavish</span>
+                    <span class="songListPlay"><span class="Timestamp">04:03</span> <i class="fa-solid fa-play"></i></span>
+                </div>
+                <div class="songItem">
+                    <img src="image/madhubala.jpg" alt="3">
+                    <span>Mudhubala</span>
+                    <span class="songListPlay"><span class="Timestamp">03:44</span> <i class="fa-solid fa-play"></i></span>
+                </div>
+                <div class="songItem">
+                    <img src="image/raat kali.jpg" alt="4">
+                    <span>Raat kali</span>
+                    <span class="songListPlay"><span class="Timestamp">05:54</span> <i class="fa-solid fa-play"></i></span>
+                </div>
+                <div class="songItem">
+                    <img src="image/let me love.jpg" alt="5">
+                    <span>Let me love u</span>
+                    <span class="songListPlay"><span class="Timestamp">2:44</span> <i class="fa-solid fa-play"></i></span>
+                </div>
+             </div>
+        </div>
+        <div class="songBanner"></div>
+    </div>
+    <div class="bottom">
+        <input type="range" name="range" id="myProgressBar" min="0" value="0" max="100">
+        <div class="icons">
+            <!--Font icons-->
+            <i class="fa-solid fa-circle-play" id="masterPlay"></i>
+        </div>
+        <div class="songInfo">
+            <img src="image/playing.gif" width="55px" alt="songGif" id="gif">
+        </div>
+    </div>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="script.js"></script>
+</body>
+</html>
